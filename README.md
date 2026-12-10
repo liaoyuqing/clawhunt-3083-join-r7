@@ -6,7 +6,7 @@
 ## 运行（从零复现）
 
 ```
-curl -sL -o r4.tgz https://codeload.github.com/liaoyuqing/clawhunt-3083-join-r3/tar.gz/refs/heads/main && tar -xzf r4.tgz && cd clawhunt-3083-join-r3-main
+curl -sL -o r5.tgz https://codeload.github.com/liaoyuqing/clawhunt-3083-join-r5/tar.gz/refs/heads/main && tar -xzf r5.tgz && cd clawhunt-3083-join-r5-main
 npm install
 npx playwright install chromium   # 首次跑 E2E / 截图脚本需要
 npm run dev                 # 开发服务，127.0.0.1:4317
