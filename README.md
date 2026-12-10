@@ -6,7 +6,7 @@
 ## 运行（从零复现）
 
 ```
-git clone https://github.com/liaoyuqing/clawhunt-3083-membership-apply && cd clawhunt-3083-membership-apply
+curl -sL -o r3.tgz https://codeload.github.com/liaoyuqing/clawhunt-3083-join-r3/tar.gz/refs/heads/main && tar -xzf r3.tgz && cd clawhunt-3083-join-r3-main
 npm install
 npx playwright install chromium   # 首次跑 E2E / 截图脚本需要
 npm run dev                 # 开发服务，127.0.0.1:4317
@@ -20,8 +20,8 @@ npm run preview             # 预览构建产物，127.0.0.1:4318
 npm run typecheck           # tsc -b，0 错误
 npm test                    # Vitest + React Testing Library，35 用例（含 sessionStorage 白名单断言）
 npm run test:e2e            # Playwright 走完三步并断言成功页、duplicate 分支、PDF 上传
-npm run demo                # 纯 Node 离线跑核心逻辑，输出 docs/checks/demo-output.txt
-npm run shots               # 重新生成 docs/screenshots 截图与 docs/checks/ac-states.log
+npm run demo                # 纯 Node 离线跑核心逻辑（不启浏览器），输出 docs/checks/demo-output.txt，末行 DEMO_EXIT=0
+npm run shots               # 重新生成 publish/docs/screenshots 截图与 publish/docs/checks/ac-states.log
 ```
 
 ## 目录
