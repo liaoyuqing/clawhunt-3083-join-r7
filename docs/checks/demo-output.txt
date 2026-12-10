@@ -1,0 +1,10 @@
+[1] empty_form company=5 intent=4 contact=5 total=14
+[1b] empty_form messages=["请填写企业名称","请选择产业方向","请选择企业规模","请选择成立年份","请填写企业简介","请至少选择一项意向类型","请填写预计工位数","请选择预计入驻月份","请选择了解渠道","请填写联系人姓名","请选择职务","请填写手机号","请填写短信验证码","请阅读并勾选隐私政策与个人信息处理授权"]
+[2] intro_limit max=500 input_len=501 input_has_error=true clamped_len=500 counter="500 / 500"
+[3] draft_has_mobile=false draft_has_sms=false draft_has_captcha=false draft_len=352 restored_mobile=""
+[4] duplicate_preset status=duplicate no=JN-2026-004271 repeat_no=JN-2026-004271
+[5] first_submit status=created no=JN-2026-550000
+[6] repeat_submit status=duplicate no=JN-2026-550000 same_as_first=true
+[7] utm {"utm_source":"poster","utm_medium":"qrcode","utm_campaign":"autumn"} form_version=join-form/1.0.0
+[summary] checks=7 failed=0
+DEMO_EXIT=0
